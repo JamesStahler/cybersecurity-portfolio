@@ -44,7 +44,7 @@ I am open to on-site, hybrid, remote, contract, and relocation opportunities whe
 
 ### Systems & Administration
 
-Windows 10/11 • Windows Server 2022 • Active Directory Domain Services • Organizational Units • User and Group Administration • DNS • Group Policy fundamentals • Windows Event Viewer • File and NTFS permission fundamentals • PowerShell • Command Prompt • VirtualBox • Hyper-V
+Windows 10/11 • Windows Server 2022 • Active Directory Domain Services • Organizational Units • User and Group Administration • DNS • Group Policy fundamentals • Windows Event Viewer • File and NTFS permission fundamentals • PowerShell • Command Prompt • VirtualBox
 
 ### Networking
 
@@ -56,7 +56,7 @@ Windows log analysis • Authentication monitoring • SIEM and IDS fundamentals
 
 ### Tools
 
-Wireshark • Nmap / Zenmap • PowerShell • Git • GitHub • Visual Studio Code • VirtualBox • Hyper-V • Linux fundamentals • SQL fundamentals • Python fundamentals
+Wireshark • Nmap / Zenmap • PowerShell • Git • GitHub • Visual Studio Code • VirtualBox • Linux fundamentals • SQL fundamentals • Python fundamentals
 
 ---
 
