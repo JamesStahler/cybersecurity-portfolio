@@ -48,7 +48,7 @@ Windows 10/11 • Windows Server 2022 • Active Directory Domain Services • O
 
 ### Networking
 
-TCP/IP • IPv4 • DNS • DHCP • NAT • Wi-Fi • DOCSIS • Ethernet • OSI model • ARP • MAC/CAM tables • VLAN fundamentals • Routing and switching fundamentals • Network troubleshooting • Packet capture and protocol analysis
+TCP/IP • IPv4 • DNS • DHCP • NAT • Wi-Fi • DOCSIS • Ethernet • OSI model • ARP • MAC/CAM tables • VLAN configuration and segmentation • Cisco IOS access switching, sticky MAC port security and routing fundamentals • Network troubleshooting • Packet capture and protocol analysis
 
 ### Cybersecurity
 
@@ -56,11 +56,17 @@ Windows log analysis • Authentication monitoring • SIEM and IDS fundamentals
 
 ### Tools
 
-Wireshark • Nmap / Zenmap • PowerShell • Git • GitHub • Visual Studio Code • VirtualBox • Linux fundamentals • SQL fundamentals • Python fundamentals
+Cisco Packet Tracer • Wireshark • Nmap / Zenmap • PowerShell • Git • GitHub • Visual Studio Code • VirtualBox • Linux fundamentals • SQL fundamentals • Python fundamentals
 
 ---
 
 ## 🚀 Featured Projects
+
+### [Enterprise Network Security Lab](https://github.com/JamesStahler/enterprise-network-security-lab) — Latest completed project
+
+Configured a Cisco Catalyst 2960 access switch in Packet Tracer with two VLANs, four access ports, static IPv4 addressing, and sticky MAC port security. Verified same-VLAN connectivity (0% packet loss), cross-VLAN isolation (100% packet loss), and ARP forwarding boundaries. Simulated an unauthorized workstation, tested shutdown and restrict violation modes, recovered an error-disabled interface, and disabled 20 unused FastEthernet ports.
+
+**Demonstrates:** Cisco IOS, VLAN segmentation, Ethernet switching, MAC/CAM tables, ARP/ICMP analysis, port security, incident recovery, and technical documentation. Includes the original Packet Tracer project and 35 documented screenshots.
 
 ### [Active Directory Homelab](https://github.com/JamesStahler/active-directory-homelab)
 
@@ -73,6 +79,12 @@ Built and documented a Windows Server 2022 domain environment using VirtualBox. 
 A collection of hands-on labs covering Windows security logs, Wireshark traffic analysis, Nmap scanning, Windows system troubleshooting, risk assessment, Linux, SQL, Python, and security operations fundamentals.
 
 **Demonstrates:** security analysis, networking, documentation, problem solving, and continuous technical development.
+
+### [Firewall Traffic Simulator](https://github.com/JamesStahler/soc-analyst-portfolio/tree/main/projects/firewall-traffic-simulator) — In progress
+
+Educational Python simulation that evaluates IP-and-port rules, logs allow/block decisions, raises threshold alerts, and summarizes simulated traffic. It does not enforce rules on live network traffic.
+
+**Demonstrates:** Python, rule evaluation, security log generation, traffic aggregation, and threshold-based alerting.
 
 ### [Live Portfolio Website](https://jamesstahler.github.io/cybersecurity-portfolio/)
 
